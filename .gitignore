@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Config with secrets / local paths
+config/config.yaml
+
+# Data and model artifacts (never commit large or raw RF data)
+data/**
+!data/.gitkeep
+*.hdf5
+*.h5
+*.iq
+*.cf32
+*.sigmf-data
+*.npy
+*.pt
+*.ckpt
+model_weights/
+
+# Logs and audit trail
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

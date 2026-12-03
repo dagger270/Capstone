@@ -1,0 +1,26 @@
+# Copy to config/config.yaml and edit. config/config.yaml is git-ignored.
+
+data:
+  # Path to RadioML 2018.01A (download from DeepSig; not bundled).
+  radioml_path: /path/to/GOLD_XYZ_OSC.0001_1024.hdf5
+  captures_dir: data/captures
+
+sdr:
+  driver: hackrf
+  sample_rate_hz: 20000000      # 20 MHz
+  default_center_hz: 2450000000 # 2.45 GHz
+  rx_gain_db: 32
+
+classifier:
+  weights_path: model_weights/resnet1d.pt
+  frame_len: 1024
+
+llm:
+  backend: dry-run              # dry-run | openai
+  # For backend: openai (works with hosted or local OpenAI-compatible servers)
+  url: https://api.openai.com/v1/chat/completions
+  model: gpt-4o-mini
+  # key is read from the RFGPT_LLM_KEY environment variable, never stored here
+
+knowledge:
+  dir: docs

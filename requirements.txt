@@ -1,0 +1,24 @@
+# Core (functional without hardware or GPU)
+numpy>=1.24
+scipy>=1.10
+pyyaml>=6.0
+
+# MCP server / LLM integration
+mcp>=1.0            # Model Context Protocol server SDK
+httpx>=0.27        # calling an LLM HTTP endpoint
+
+# --- Optional extras (install as needed) ---
+# Machine learning (classifier training/inference): [ml]
+# torch>=2.1
+# h5py>=3.9          # reading RadioML 2018.01A .hdf5
+# scikit-learn>=1.3  # stratified splits, metrics
+
+# SDR capture (requires system SoapySDR + HackRF drivers): [sdr]
+# SoapySDR          # usually installed via system package manager, not pip
+# pyhackrf2         # pure-python alternative for simple captures
+
+# UI (operator console): [ui]
+# streamlit>=1.30
+
+# Dataset generation: [data]
+# torchsig>=1.0
